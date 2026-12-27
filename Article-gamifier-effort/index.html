@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timothé AZOULAI Portfolio Design UX/UI-Article-Gamifier-l'effort</title>
+    <link rel="canonical" href="https://timotheazoulai-creator.github.io/Article-gamifier-effort/" />
+    <meta name="description"
+        content="Comment Strava transforme la course à pied en jeu : récompenses, séries, Local Legend et Kudos, analysés par un designer UX/UI et coureur.">
+    <link rel="stylesheet" href="./Ressources-article-gamifier-effort/apparence.css">
+    <link rel="icon" type="image/x-icon" href="./Ressources-article-gamifier-effort/logo header.svg">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;1,300&display=swap">
+</head>
+
+<body>
+
+    <header>
+        <a class="lien-logo" href="../index.html"> <img class="logo-header" src="./Ressources-article-gamifier-effort/logo header.svg"
+                alt="Retourner à l'accueil" loading="lazy" />
+            <span class="nom-header">Timothé Azoulai</span>
+        </a>
+        <nav>
+            <ul id="menu" popover onclick="this.hidePopover()">
+                <li><a href="../index.html#mes-projets"> Mes projets </a></li>
+                <li><a href="../index.html#mes-articles"> Mes articles </a></li>
+                <li><a href="../Page-a-propos/index.html"> A propos </a></li>
+                <li><a href="#contacts"> Contacts </a></li>
+            </ul>
+        </nav>
+        <button class="bouton-menu" popovertarget="menu" aria-label="Menu">
+            <img src="./Ressources-article-gamifier-effort/menu-burger.svg" alt="" aria-hidden="true" />
+        </button>
+    </header>
+
+
+    <main>
+        <div class="surface-secondaire">
+            <section>
+                <div class="titre-sigle-section">
+                    <img class="graphique-titre"
+                        src="./Ressources-article-gamifier-effort/graphique-titre-section-creme.svg" alt=""
+                        aria-hidden="true" />
+                    <div class="titre-sigle-fond-secondaire">
+                        <h2>GAMIFIER L'EFFORT</h2>
+                        <h4>Article sur le design</h4>
+                    </div>
+                </div>
+
+                <div class="presentation-description">
+                    <div class="presentation-description-texte">
+                        <h3>COURIR VIA UNE APPLICATION</h3>
+                        <p>
+                            Courir est une activité solitaire qui peut se révéler exigeante. Pourtant, des millions de
+                            coureurs ne s'élancent plus sans déclencher leur application. En observant ma propre
+                            pratique et celle de la communauté, j'ai analysé les mécanismes de gamification utilisés
+                            par Strava qui transforment un simple effort physique en une véritable habitude numérique.
+                        </p>
+                    </div>
+
+                    <img src="./Ressources-article-gamifier-effort/photo-coureur.avif"
+                        alt="Coureur vu de dos sur un chemin de campagne" fetchpriority="high" style="aspect-ratio: auto 800 / 800;" />
+                </div>
+            </section>
+        </div>
+
+        <section class="section-partie1">
+            <h3>LA RÉCOMPENSE IMMÉDIATE ET LE SENTIMENT D'ACCOMPLISSEMENT</h3>
+
+            <div>
+                <p>Dès la fin d'une course, Strava active des leviers de satisfaction puissants pour valoriser l'effort.
+                    Une animation attractive est déclenchée et affiche le parcours effectué, ponctué de récompenses sous
+                    forme d'icônes sur différents tronçons (par exemple : « Allée des chevaux : 2e meilleur temps »).
+                </p>
+                <div class="deux-images">
+                    <img src="./Ressources-article-gamifier-effort/capture-course-terminee.avif"
+                        alt="Écran Strava à l'arrêt d'une course : 10,21 km en 46 min 58 s" loading="lazy" style="aspect-ratio: auto 540 / 1200;" />
+                    <img src="./Ressources-article-gamifier-effort/capture-parcours-recompenses.avif"
+                        alt="Carte du parcours terminé, avec des médailles de record sur plusieurs tronçons" loading="lazy" style="aspect-ratio: auto 540 / 1200;" />
+                </div>
+            </div>
+
+            <div>
+                <img src="./Ressources-article-gamifier-effort/capture-trajectoire-3d.avif"
+                    alt="Carte d'un parcours autour d'un lac, avec le bouton 3D et le bouton de lecture" loading="lazy" style="aspect-ratio: auto 540 / 1200;" />
+                <p>On peut également visualiser sa trajectoire sous forme de vidéo en 3D, ce qui renforce la fierté du
+                    trajet accompli. Les <b>badges</b> de défis mensuels jouent ce même rôle : ils donnent un objectif
+                    concret et gratifiant qui pousse à enregistrer chaque kilomètre.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="section-partie2">
+            <h3>LA RÉTENTION PAR LA RÉGULARITÉ ET LA COMPÉTITION LOCALE</h3>
+
+            <div>
+                <p>Pour que le coureur revienne semaine après semaine, l'application s'appuie sur la régularité. Le
+                    système de séries (streaks / <b>flammes</b>) impose un rythme en nous incitant à courir au moins une
+                    fois par semaine pour ne pas briser la « chaîne » en cours. Cela crée une habitude d'usage : par
+                    peur de perdre sa dynamique, on lance l'application même pour de petites sorties ou une marche
+                    quotidienne.
+                </p>
+                <div class="deux-images">
+                    <img src="./Ressources-article-gamifier-effort/capture-serie-deux-semaines.avif"
+                        alt="Sortie Strava avec le message « You reached a 2 week streak! »" loading="lazy" style="aspect-ratio: auto 540 / 1200;" />
+                    <img src="./Ressources-article-gamifier-effort/capture-progression-flammes.avif"
+                        alt="Page de progression Strava avec une flamme indiquant une série de 2 semaines" loading="lazy" style="aspect-ratio: auto 540 / 1200;" />
+                </div>
+            </div>
+
+            <div>
+                <img src="./Ressources-article-gamifier-effort/capture-local-legend.avif"
+                    alt="E-mail de Strava annonçant la perte du titre de Local Legend" loading="lazy" style="aspect-ratio: auto 540 / 1200;" />
+                <p>À cela s'ajoute le titre de <b>Local Legend</b>, qui récompense non pas la vitesse mais la fréquence
+                    de passage sur un segment, rendant la compétition accessible à tous.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="section-partie3">
+            <h3>LA VALIDATION SOCIALE : LE MOTEUR DE L'ENGAGEMENT</h3>
+
+            <div>
+                <p>Enfin, la gamification chez Strava est indissociable de son aspect communautaire. Les <b>Kudos</b>
+                    (l'équivalent du « J'aime ») agissent comme une récompense sociale immédiate : partager sa sortie
+                    sur le fil d'actualité et recevoir des encouragements renforce l'envie de recommencer. Savoir que
+                    ses proches ou d'autres coureurs suivent sa progression transforme une séance solitaire en un rituel
+                    collectif où l'absence de publication donne presque l'impression d'une course « non comptabilisée ».
+                </p>
+                <img src="./Ressources-article-gamifier-effort/capture-kudos.avif"
+                    alt="Fil d'actualité Strava : la sortie d'un coureur, avec la mention « 4 gave kudos »" loading="lazy" style="aspect-ratio: auto 540 / 1200;" />
+            </div>
+        </section>
+
+
+        <section class="section-conclusion">
+            <p>L'expérience proposée par Strava montre que son succès ne repose pas seulement sur la précision de ses
+                données GPS, mais sur sa capacité à transformer l'effort en un jeu motivant. Entre récompenses
+                visuelles, séries de régularité et validation sociale par les Kudos, la gamification crée une boucle
+                d'engagement redoutable qui rend l'application indispensable au quotidien des coureurs.
+            </p>
+        </section>
+
+
+        <section class="section-retour">
+            <a class="retour-accueil" href="../index.html">
+                <img src="./Ressources-article-gamifier-effort/fleche-droite.svg" alt="" aria-hidden="true" width="24" loading="lazy" />
+                <h4>Retour à l'accueil</h4>
+            </a>
+        </section>
+
+    </main>
+
+    <div class="surface-secondaire">
+        <footer id="contacts">
+            <div class="rubriques-footer">
+                <div class="coordonnees">
+                    <h4>Me contacter</h4>
+                    <ul>
+                        <li><a href="tel:+33781366506">+33 7 81 36 65 06</a></li>
+                        <li><a href="mailto:timotheazoulai@gmail.com">timotheazoulai@gmail.com</a></li>
+                        <li>Valenciennes, France</li>
+                    </ul>
+                </div>
+                <div class="reseaux">
+                    <h4>Réseaux</h4>
+                    <ul>
+                        <li>
+                            <a href="https://fr.linkedin.com/in/timoth%C3%A9-azoulai-00a65016b">
+                                <img src="./Ressources-article-gamifier-effort/logo-linkedin.svg" alt="" aria-hidden="true" loading="lazy">
+                                <span>Timothé Azoulai</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://profile.indeed.com/?hl=fr_FR&co=FR&from=gnav-homepage">
+                                <img src="./Ressources-article-gamifier-effort/logo-indeed.svg" alt="" aria-hidden="true" loading="lazy">
+                                <span>Timothé Azoulai</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="mentions-legales">
+                    <h4>Mentions légales</h4>
+                    <p>Éditeur et directeur de la publication : Timothé Azoulai</p>
+                    <p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</p>
+                    <p>Contact de l'hébergeur : <a href="https://support.github.com">support.github.com</a></p>
+                    <p>© 2026 Timothé Azoulai. Tous droits réservés.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>

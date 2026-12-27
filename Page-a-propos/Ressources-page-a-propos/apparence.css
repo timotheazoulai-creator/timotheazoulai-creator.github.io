@@ -1,0 +1,624 @@
+:root {
+    --surface-primaire: #F5F1EA;
+    --surface-secondaire: #3B774A;
+    --surface-hover-nav-bar: #bad5c0;
+    --textes-fond-creme: #1F2A44;
+    --textes-fond-vert: #F5F1EA;
+}
+
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--surface-primaire);
+    color: var(--textes-fond-creme);
+    margin: 0;
+}
+
+section {
+    margin: 0 clamp(24px, 47vw - 446px, 140px);
+    padding: 100px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+}
+
+.surface-secondaire {
+
+    background-color: var(--surface-secondaire);
+    color: var(--textes-fond-vert);
+}
+
+p {
+    font-size: 16px;
+    margin: 0px;
+}
+
+h1 {
+    font-size: 44px;
+    font-weight: 400;
+    margin: 0px;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 400;
+    margin: 0px;
+
+}
+
+h3 {
+    font-size: 32px;
+    margin: 0px;
+}
+
+h4 {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0px;
+}
+
+header {
+
+    padding-top: 16px;
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    gap: 96px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+header nav {
+    flex: 1;
+}
+
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+header li {
+    padding-block: 12px;
+    padding-inline: 24px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header li a {
+    display: block;
+    padding: 16px 28px;
+    margin: -16px -28px;
+}
+
+header li:hover {
+    background-color: var(--surface-hover-nav-bar);
+}
+
+header li:active {
+    background-color: var(--surface-secondaire);
+    color: var(--textes-fond-vert);
+    transform: scale(0.95);
+}
+
+header img {
+    cursor: pointer;
+    transition: transform 0.15s;
+}
+
+header img:active {
+    transform: scale(0.90);
+}
+
+.logo-header {
+    display: block;
+    width: 36px;
+}
+
+footer {
+    margin: 0 clamp(24px, 47vw - 446px, 140px);
+    padding: 84px 0;
+    color: var(--textes-fond-vert);
+}
+
+footer h4 {
+    font-weight: bold;
+    margin: 1.33em 0;
+}
+
+footer p {
+    margin: 1em 0;
+}
+
+.reseaux img {
+    width: 24px;
+}
+
+.rubriques-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.mentions-legales {
+    max-width: 400px;
+}
+
+.rubriques-footer ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    gap: 8px;
+}
+
+.reseaux a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+
+h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0px;
+}
+
+section>h3 {
+    text-align: center;
+}
+
+.domaines-competences {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+}
+
+.domaines-competences > div {
+    padding: 24px;
+    border-radius: 16px;
+    background-color: var(--surface-secondaire);
+    color: var(--textes-fond-vert);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    gap: 16px;
+    max-width: 260px;
+}
+
+.domaines-competences ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    text-align: left;
+    padding: 0 0 0 16px;
+    margin: 0;
+}
+
+
+
+.logiciels-prix {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+}
+
+.logiciels-prix > div {
+    display: flex;
+    flex-direction: column;
+align-items: center;    
+gap: 16px;
+}
+
+
+.logiciels-prix li {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.logiciels-prix ul {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+
+}
+
+.logiciels-prix .liste-logiciels {
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+}
+
+.liste-logiciels li {
+    width: 88px;
+    align-items: center;
+}
+
+.liste-logiciels img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+}
+
+
+.savoir-etre-langues-prix {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 48px;
+}
+
+.savoir-etre-langues {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.savoir-etre-langues > div,
+.savoir-etre-langues-prix > .prix-certifications {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+    align-items: center;
+}
+
+.savoir-etre-langues ul,
+.prix-certifications ul {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    gap: 8px;
+}
+
+
+.savoir-etre li, .langues li {
+
+    list-style: none;
+        white-space: nowrap;
+    padding-block: 8px;
+    padding-inline: 14px;
+    border: 2px solid var(--surface-secondaire);
+    border-radius: 48px;
+    align-items: center;
+
+}
+
+.prix-certifications {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+}
+
+
+.prix-certifications li {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    gap: 8px;
+    
+}
+
+.passions {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 26px;
+}
+
+.passion-texte {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+
+.passion {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 16px;
+}
+
+.image-passion img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.bouton-voir-plus {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-self: flex-start;
+    gap: 8px;
+    padding-block: 8px;
+    padding-inline: 14px;
+    border: 2px solid var(--surface-secondaire);
+    border-radius: 48px;
+    transition: background-color 0.3s;
+}
+
+.bouton-voir-plus:hover {
+    background-color: var(--surface-hover-nav-bar);
+}
+
+.bouton-voir-plus:active {
+    background-color: var(--surface-secondaire);
+    color: var(--textes-fond-vert);
+    transform: scale(0.95);
+}
+
+.experiences-formations {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 24px;
+}
+
+.experiences, .formations {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+
+.experiences-formations ul {
+    padding: 0px;
+    margin: 0px;
+}
+
+.experiences-formations li {
+    list-style: none
+}
+
+
+.retour-accueil {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-self: center;
+    gap: 8px;
+    padding-block: 8px;
+    padding-inline: 24px;
+    border: 2px solid var(--surface-secondaire);
+    border-radius: 48px;
+    transition: background-color 0.3s;
+}
+
+.retour-accueil:hover {
+    background-color: var(--surface-hover-nav-bar);
+}
+
+.retour-accueil:active {
+    background-color: var(--surface-secondaire);
+    color: var(--textes-fond-vert);
+    transform: scale(0.95);
+}
+
+.section-retour img {
+   transform: rotate(180deg);
+  
+
+}
+
+.bouton-voir-plus:active img,
+.retour-accueil:active img {
+    filter: brightness(0) invert(1);
+}
+
+/* MENU BURGER : caché sur ordinateur, visible sous 1000px */
+
+.bouton-menu {
+    display: none;
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.bouton-menu img {
+    display: block;
+}
+
+/* annule le style que le navigateur donne à un élément popover */
+header nav ul {
+    position: static;
+    width: auto;
+    height: auto;
+    border: none;
+    background: none;
+    color: inherit;
+    overflow: visible;
+}
+
+@media (max-width: 1000px) {
+
+    .bouton-menu {
+        display: block;
+    }
+
+    header nav ul {
+        display: none;
+    }
+
+    header nav ul:popover-open {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        position: absolute;
+        inset: 72px 24px auto auto;
+        padding: 16px;
+        background-color: var(--surface-primaire);
+        border: 2px solid var(--surface-secondaire);
+        border-radius: 24px;
+    }
+}
+
+/* NOM À CÔTÉ DU LOGO : caché sur ordinateur, visible sous 1000px */
+
+.nom-header {
+    display: none;
+    font-size: 18px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+@media (max-width: 1000px) {
+
+    header {
+        gap: 16px;
+    }
+
+    .lien-logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .nom-header {
+        display: block;
+    }
+}
+
+/* RESPONSIVE DU CONTENU : toujours à la fin du fichier */
+
+@media (max-width: 1000px) {
+
+    section,
+    footer,
+    header {
+        margin-inline: 0;
+        padding-inline: 24px;
+    }
+}
+@media (max-width: 1000px) {
+
+    .domaines-competences,
+    .logiciels-prix,
+    .savoir-etre-langues-prix {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .domaines-competences > div {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .logiciels-prix {
+        gap: 48px;
+    }
+
+    .logiciels-prix .liste-logiciels {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .experiences-formations {
+        flex-direction: column;
+        gap: 48px;
+    }
+
+}
+@media (max-width: 1000px) {
+
+    .rubriques-footer {
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-start;
+        text-align: left;
+        gap: 24px;
+    }
+}
+@media (max-width: 1000px) {
+
+    .savoir-etre-langues {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .passions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 48px;
+    }
+
+    .passion {
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+/* TOUT À GAUCHE sous 1000px, avec des lignes de texte de 600px maximum */
+
+@media (max-width: 1000px) {
+
+    section p,
+    section h2,
+    section h3 {
+        max-width: 600px;
+    }
+
+    .retour-accueil,
+    .retour-projets {
+        align-self: flex-start;
+    }
+    section>h3 {
+        text-align: left;
+    }
+
+    .logiciels-prix > div,
+    .liste-logiciels li {
+        align-items: flex-start;
+    }
+
+    .savoir-etre-langues > div,
+    .savoir-etre-langues-prix > .prix-certifications {
+        align-items: flex-start;
+        text-align: left;
+    }
+}
