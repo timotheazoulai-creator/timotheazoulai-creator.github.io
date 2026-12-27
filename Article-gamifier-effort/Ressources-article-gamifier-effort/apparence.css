@@ -185,9 +185,13 @@ header img:active {
 }
 
 
-.titre-sigle-fond-secondaire h2,
+.titre-sigle-fond-secondaire h1,
 .titre-sigle-fond-secondaire h4 {
     margin: 0;
+}
+
+.titre-sigle-fond-secondaire h1 {
+    font-size: 40px;
 }
 
 
