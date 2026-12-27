@@ -180,9 +180,13 @@ header img:active {
 }
 
 
-.titre-sigle-fond-secondaire h2,
+.titre-sigle-fond-secondaire h1,
 .titre-sigle-fond-secondaire h4 {
     margin: 0;
+}
+
+.titre-sigle-fond-secondaire h1 {
+    font-size: 40px;
 }
 
 .presentation-description {
@@ -221,8 +225,8 @@ header img:active {
 
 
 .presentation-description img {
-    width: 22vw;
-    max-width: 300px;
+    width: 30vw;
+    max-width: 560px;
     height: auto;
     align-self: center;
 }
@@ -641,6 +645,7 @@ footer p {
 
     .presentation-description img {
         width: 100%;
+        max-width: 300px;
     }
 }
 
